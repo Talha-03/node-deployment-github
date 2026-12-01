@@ -15,7 +15,7 @@ jobs:
 
 
       - name: Deploy Via SSH
-        uses: applyboy/ssh-action@v1.0.3
+        uses: appleboy/ssh-action@v1.0.3
         with:
           host: 10.1.14.151
           username: root
