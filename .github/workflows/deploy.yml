@@ -20,7 +20,7 @@ jobs:
           host: 10.1.14.151
           username: root
           key: ${{ secrets.SSH_KEY }}
-          script:
+          script: |
             cd /home/inara/cicd/node-deployment-github
             git pull
             docker compose up -d --build
