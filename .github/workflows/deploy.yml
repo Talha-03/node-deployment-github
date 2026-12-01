@@ -20,6 +20,8 @@ jobs:
           host: 10.1.14.151
           username: inara
           port: 22
+          command_timeout: 30m
+
           key: ${{ secrets.SSH_KEY }}
           script_stop: true
           script: |
