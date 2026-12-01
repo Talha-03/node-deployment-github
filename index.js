@@ -2,7 +2,7 @@ const express=require('express');
 const app=express()
 const PORT = process.env.PORT?? 8080
 app.get('/',(req,res)=>{
-    return res.json({msg:"Hello from server on local machine"})
+    return res.json({msg:"Hello from server on local"})
 })
 
 app.listen(PORT,()=>{
