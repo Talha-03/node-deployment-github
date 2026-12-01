@@ -19,7 +19,7 @@ jobs:
         with:
           host: 10.1.14.151
           username: inara
-          port 22
+          port: 22
           key: ${{ secrets.SSH_KEY }}
           scrit_stop:true
           script: |
